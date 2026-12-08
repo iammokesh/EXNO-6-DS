@@ -85,4 +85,4 @@ plt.show()
 
 
 # Result:
- Include your result here
+Thus the code and output verfied
